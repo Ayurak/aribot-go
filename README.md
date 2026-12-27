@@ -1,9 +1,11 @@
+<img src="aribot-logo.png" alt="Aribot" width="96">
+
 # Aribot Go SDK
 
 The Go client for [Aribot](https://aribot.ayurak.com) by Ayurak: security gates for code changes, the agent decision API for AI agents, code review against the threat model, pipeline security, threat modeling, compliance and remediation, from your own Go services, tools and CI jobs.
 
 ```bash
-go get github.com/Ayurak/aribot-go@v1.0.0
+go get github.com/Ayurak/aribot-go@v1.0.1
 ```
 
 Go 1.22 or later. The module uses the Go standard library only.

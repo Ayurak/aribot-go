@@ -1,8 +1,12 @@
 # Changelog
 
+## 1.0.1
+
+Documentation only: the Aribot logo in the README and the corrected first-release note below. No code changes.
+
 ## 1.0.0
 
-The first release of the Go SDK, under the module path `github.com/Ayurak/aribot-go`. It replaces the earlier client under `github.com/ayurak/aribot-go` (2.0.0 in its go.mod), which was never published. Every call goes to a route that exists in the Aribot API today.
+The first release of the Go SDK, under the module path `github.com/Ayurak/aribot-go` (the same client is also published as `github.com/Aristiun-B-V/aribot-go`). It replaces an earlier unpublished client (2.0.0 in its go.mod). Every call goes to a route that exists in the Aribot API today.
 
 The earlier client made 68 distinct calls. In 1.0.0:
 
